@@ -1,19 +1,19 @@
 {
-  "versionCode": 116,
-  "versionName": "1.0.115",
-  "apkUrl": "https://github.com/Powert84/homenet-releases/releases/download/v1.0.115/HomeNet-1.0.115.apk",
+  "versionCode": 117,
+  "versionName": "1.0.116",
+  "apkUrl": "https://github.com/Powert84/homenet-releases/releases/download/v1.0.116/HomeNet-1.0.116.apk",
   "apkUrls": [
-    "https://github.com/Powert84/homenet-releases/releases/download/v1.0.115/HomeNet-1.0.115.apk"
+    "https://github.com/Powert84/homenet-releases/releases/download/v1.0.116/HomeNet-1.0.116.apk"
   ],
-  "sha256": "d80208e7bfc09db9d740900b808ffa84bb0e9ca294fb90a4b6389b0a819db178",
+  "sha256": "0142acb231c723090236e738097f6ebaf69aaf2a4cf5d6fc32ab099a104dac43",
   "changelogAr": [
-    "إصلاح رسالة الخطأ الإنجليزية اللي كانت بتظهر في نافذة التحديث.",
-    "فحص التحديث بقى بيفتح اتصال جديد لكل تحويل، فالفحص بيكمل من غير أخطاء.",
-    "«ثغرات الراوتر» بقى بيقول «مفتوح من بره» و«مقفول من بره» بدل «مفعّل/مغلق»."
+    "سبع لغات جديدة: البرتغالية (البرازيل)، الروسية، الإيطالية، التركية، الإندونيسية، الهندية، الفارسية.",
+    "كل نص في التطبيق مترجم في ال13 لغة.",
+    "اسم كل لغة مكتوب بحروفها، والعربي بس هو اللي من اليمين للشمال."
   ],
   "changelogEn": [
-    "Fixed the English error message that sometimes appeared in the update window.",
-    "The update check now opens a new connection for every redirect, so it finishes without errors.",
-    "The router exposure row now says open from outside or closed from outside instead of on and off."
+    "Seven new languages: Portuguese (Brazil), Russian, Italian, Turkish, Indonesian, Hindi and Persian.",
+    "Every string in the app is translated in all 13 languages.",
+    "Each language is listed in its own script, and only Arabic reads right to left."
   ]
 }
