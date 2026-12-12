@@ -1,19 +1,19 @@
 {
-  "versionCode": 129,
-  "versionName": "1.0.128",
-  "apkUrl": "https://github.com/Powert84/homenet-releases/releases/download/v1.0.128/HomeNet-1.0.128.apk",
+  "versionCode": 130,
+  "versionName": "1.0.129",
+  "apkUrl": "https://github.com/Powert84/homenet-releases/releases/download/v1.0.129/HomeNet-1.0.129.apk",
   "apkUrls": [
-    "https://github.com/Powert84/homenet-releases/releases/download/v1.0.128/HomeNet-1.0.128.apk"
+    "https://github.com/Powert84/homenet-releases/releases/download/v1.0.129/HomeNet-1.0.129.apk"
   ],
-  "sha256": "7f50237639136ce35a33e6d6dbeff8640e96db38a2496a9df9681d04ce99189f",
+  "sha256": "a49a0f9248a03746b5be2628e48a69714f366466f4ebac79c5c41b4b5b1b61a4",
   "changelogAr": [
     "أعمدة الإشارة بقت من نفس النسبة المكتوبة جنبها: كل عمود 20%، فـ40% = عمودين و100% = خمسة.",
     "النسبة نفسها بقت من مقياس RSRP: ‎-80 dBm أو أقوى = 100%، و‎-140 dBm = 0%.",
-    "المقياس الكبير ومقياس كل شريحة بقوا بيستخدموا نفس الحساب بالظبط."
+    "كشف الكاميرات بقى يستخدم ONVIF وUPnP وmDNS ومعاهم منافذ الكاميرات، ويقول كام جهاز اتفحص وكام منفذ فتح."
   ],
   "changelogEn": [
     "The signal bars now come from the percent printed next to them: each bar is 20%, so 40% is two bars and 100% is five.",
     "The percent itself now uses the RSRP scale: -80 dBm or better is 100%, -140 dBm is 0%.",
-    "The big meter and each SIM meter use the same calculation."
+    "Camera discovery now uses ONVIF, UPnP, mDNS and the camera ports, and reports how many devices were probed and how many ports opened."
   ]
 }
