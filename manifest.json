@@ -1,19 +1,19 @@
 {
-  "versionCode": 122,
-  "versionName": "1.0.121",
-  "apkUrl": "https://github.com/Powert84/homenet-releases/releases/download/v1.0.121/HomeNet-1.0.121.apk",
+  "versionCode": 124,
+  "versionName": "1.0.123",
+  "apkUrl": "https://github.com/Powert84/homenet-releases/releases/download/v1.0.123/HomeNet-1.0.123.apk",
   "apkUrls": [
-    "https://github.com/Powert84/homenet-releases/releases/download/v1.0.121/HomeNet-1.0.121.apk"
+    "https://github.com/Powert84/homenet-releases/releases/download/v1.0.123/HomeNet-1.0.123.apk"
   ],
-  "sha256": "26065387f525291e176d6b1a58d3b89f8d4a4bfbe166e66028e4f413e2cdbb0a",
+  "sha256": "5478753fe5f0f14838d3353a032ed0356b2beb50898014b6575e43673d9d5885",
   "changelogAr": [
-    "تقرير الأمان بقى بيفلتر صح: تطبيقات النظام ومتاجر الشركات مش بتتحسب «من خارج المتجر»، و«مشكوك فيها» بقت اللي عليه خطر فعلي، ومفيش تكرار، وكل سطر فيه اسم الحزمة والسبب.",
-    "الأقسام الطويلة بتتحصر في أول 20 سطر ومعاها العدد الكلي، وسطر الواي فاي بيقول اسم الشبكة ونوع تشفيرها.",
-    "كل سطر في الإعدادات بقى ليه أيقونة: وضع بسيط (مفتاح)، تقرير أسبوعي (تقويم)، تنبيه السرعة (جرس)، وزرار الإغلاق (علامة X)."
+    "فحص التحديث بقى بيقرا المانيفست من GitHub API اللي مش بيتخزن، فمش هيقول «آخر نسخة» وهو فيه تحديث.",
+    "raw.githubusercontent بقى احتياطي تاني، وjsDelivr اتشال.",
+    "أي مصدر يرجع نسخة أقدم من المسطّبة بيتخطى، والفحص بيجرب اللي بعده."
   ],
   "changelogEn": [
-    "The security report filters properly now: system apps and maker stores are not counted as outside the store, suspicious means real risk, no duplicates, and each line names the package and the reason.",
-    "Long sections show the first 20 lines plus the total, and the Wi-Fi line names the network and its encryption.",
-    "Every settings row has an icon: simple mode, weekly report, speed alert and the Close button."
+    "The update check now reads the manifest from the GitHub API, which is not cached, so it will not say you are up to date while an update exists.",
+    "raw.githubusercontent is now the second choice and jsDelivr is gone.",
+    "A source that answers with something older than the installed build is skipped and the next one is tried."
   ]
 }
