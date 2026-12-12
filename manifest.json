@@ -1,25 +1,19 @@
 {
-  "versionCode": 121,
-  "versionName": "1.0.120",
-  "apkUrl": "https://github.com/Powert84/homenet-releases/releases/download/v1.0.120/HomeNet-1.0.120.apk",
+  "versionCode": 122,
+  "versionName": "1.0.121",
+  "apkUrl": "https://github.com/Powert84/homenet-releases/releases/download/v1.0.121/HomeNet-1.0.121.apk",
   "apkUrls": [
-    "https://github.com/Powert84/homenet-releases/releases/download/v1.0.120/HomeNet-1.0.120.apk"
+    "https://github.com/Powert84/homenet-releases/releases/download/v1.0.121/HomeNet-1.0.121.apk"
   ],
-  "sha256": "fc4d2e69875d0beaf0e93a79e798ca6fa48f4b4c9d10a6ac273b8502453d4121",
+  "sha256": "26065387f525291e176d6b1a58d3b89f8d4a4bfbe166e66028e4f413e2cdbb0a",
   "changelogAr": [
-    "تقرير الأمان بقى بيفلتر صح: تطبيقات النظام ومتاجر الشركات (Play وGalaxy وAppGallery وGetApps وHeyTap وHonor وVivo وAmazon) مش بتتحسب «من خارج المتجر».",
-    "«برامج مشكوك فيها» بقت اللي من خارج المتجر ومعاه خطر فعلي، مش كل التطبيقات.",
-    "مفيش تكرار: كل حزمة بتظهر مرة واحدة، وكل سطر فيه اسم التطبيق واسم الحزمة والسبب.",
-    "الأقسام الطويلة بتتحصر في أول 20 سطر ومعاها العدد الكلي.",
-    "سطر الواي فاي بيقول اسم الشبكة ونوع تشفيرها.",
-    "صلاحية الوصول بتتقرأ من قايمة أندرويد الفعلية كمان مش من الأذونات المعلنة بس."
+    "تقرير الأمان بقى بيفلتر صح: تطبيقات النظام ومتاجر الشركات مش بتتحسب «من خارج المتجر»، و«مشكوك فيها» بقت اللي عليه خطر فعلي، ومفيش تكرار، وكل سطر فيه اسم الحزمة والسبب.",
+    "الأقسام الطويلة بتتحصر في أول 20 سطر ومعاها العدد الكلي، وسطر الواي فاي بيقول اسم الشبكة ونوع تشفيرها.",
+    "كل سطر في الإعدادات بقى ليه أيقونة: وضع بسيط (مفتاح)، تقرير أسبوعي (تقويم)، تنبيه السرعة (جرس)، وزرار الإغلاق (علامة X)."
   ],
   "changelogEn": [
-    "The security report now filters properly: system apps and maker stores (Play, Galaxy, AppGallery, GetApps, HeyTap, Honor, Vivo, Amazon) are not counted as outside the store.",
-    "Suspicious now means outside the store and carrying real risk, not every app.",
-    "No duplicates: one line per package, each with the app name, its package and the reason.",
-    "Long sections show the first 20 lines plus the total.",
-    "The Wi-Fi line names the network and its encryption.",
-    "Accessibility is also read from Android own enabled list, not only from declared permissions."
+    "The security report filters properly now: system apps and maker stores are not counted as outside the store, suspicious means real risk, no duplicates, and each line names the package and the reason.",
+    "Long sections show the first 20 lines plus the total, and the Wi-Fi line names the network and its encryption.",
+    "Every settings row has an icon: simple mode, weekly report, speed alert and the Close button."
   ]
 }
