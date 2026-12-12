@@ -1,19 +1,21 @@
 {
-  "versionCode": 117,
-  "versionName": "1.0.116",
-  "apkUrl": "https://github.com/Powert84/homenet-releases/releases/download/v1.0.116/HomeNet-1.0.116.apk",
+  "versionCode": 120,
+  "versionName": "1.0.119",
+  "apkUrl": "https://github.com/Powert84/homenet-releases/releases/download/v1.0.119/HomeNet-1.0.119.apk",
   "apkUrls": [
-    "https://github.com/Powert84/homenet-releases/releases/download/v1.0.116/HomeNet-1.0.116.apk"
+    "https://github.com/Powert84/homenet-releases/releases/download/v1.0.119/HomeNet-1.0.119.apk"
   ],
-  "sha256": "0142acb231c723090236e738097f6ebaf69aaf2a4cf5d6fc32ab099a104dac43",
+  "sha256": "9e815c36fb6760de7e7637b484e52ddf632bde875f5643f6af8b7296292b8474",
   "changelogAr": [
-    "سبع لغات جديدة: البرتغالية (البرازيل)، الروسية، الإيطالية، التركية، الإندونيسية، الهندية، الفارسية.",
-    "كل نص في التطبيق مترجم في ال13 لغة.",
-    "اسم كل لغة مكتوب بحروفها، والعربي بس هو اللي من اليمين للشمال."
+    "المقياس فوق بقى مكتوب جنبه الشريحة اللي بيقيسها، ولو هي الافتراضية للبيانات بيقول كده.",
+    "جوه كل شريحة مقياس صغير ورقمه بالـdBm والنسبة.",
+    "استهلاك الموبايل بقى سطر واحد بدل فقرة.",
+    "صفحة الأمان بقى ليها تقرير: زر يصدر ملف نصي فيه اللي في الصفحة ويشاركه."
   ],
   "changelogEn": [
-    "Seven new languages: Portuguese (Brazil), Russian, Italian, Turkish, Indonesian, Hindi and Persian.",
-    "Every string in the app is translated in all 13 languages.",
-    "Each language is listed in its own script, and only Arabic reads right to left."
+    "The top meter now names the SIM it reads, and says so when that SIM is the default data one.",
+    "Every SIM block has its own small meter with its dBm and percent.",
+    "Mobile usage is one short row instead of a paragraph.",
+    "The security page now has its own report: one button exports a text file of what is on the page and shares it."
   ]
 }
