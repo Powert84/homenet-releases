@@ -1,21 +1,19 @@
 {
-  "versionCode": 118,
-  "versionName": "1.0.117",
-  "apkUrl": "https://github.com/Powert84/homenet-releases/releases/download/v1.0.117/HomeNet-1.0.117.apk",
+  "versionCode": 117,
+  "versionName": "1.0.116",
+  "apkUrl": "https://github.com/Powert84/homenet-releases/releases/download/v1.0.116/HomeNet-1.0.116.apk",
   "apkUrls": [
-    "https://github.com/Powert84/homenet-releases/releases/download/v1.0.117/HomeNet-1.0.117.apk"
+    "https://github.com/Powert84/homenet-releases/releases/download/v1.0.116/HomeNet-1.0.116.apk"
   ],
-  "sha256": "1fedeea48960189e47abc0078977a8fe748f0d2e2c178c789b089bfa3a115876",
+  "sha256": "0142acb231c723090236e738097f6ebaf69aaf2a4cf5d6fc32ab099a104dac43",
   "changelogAr": [
-    "قسم «شبكة الموبايل» جنب الواي فاي: المشغّل، نوع الشبكة، قوة الإشارة، التجوال، حالة البيانات، عنوان IP، والاستهلاك.",
-    "مقياس إشارة بأعمدة بيتحرك مع القراءة، وجنبه dBm والنسبة، وزرار «قياس» وسطر «آخر قياس».",
-    "الشريحتين كل واحدة لوحدها، وأي حاجة أندرويد مايوفرهاش مكتوب «غير متاح».",
-    "في الإعدادات: تحديث تلقائي للإشارة، مقفول افتراضيًا."
+    "سبع لغات جديدة: البرتغالية (البرازيل)، الروسية، الإيطالية، التركية، الإندونيسية، الهندية، الفارسية.",
+    "كل نص في التطبيق مترجم في ال13 لغة.",
+    "اسم كل لغة مكتوب بحروفها، والعربي بس هو اللي من اليمين للشمال."
   ],
   "changelogEn": [
-    "A mobile network section next to Wi-Fi: carrier, network type, signal, roaming, data state, IP and usage.",
-    "A signal meter that moves with the reading, with dBm and percent beside it, a Measure button and a last-reading row.",
-    "Each SIM is listed separately, and anything Android does not provide says Not available.",
-    "In Settings: automatic signal refresh, off by default."
+    "Seven new languages: Portuguese (Brazil), Russian, Italian, Turkish, Indonesian, Hindi and Persian.",
+    "Every string in the app is translated in all 13 languages.",
+    "Each language is listed in its own script, and only Arabic reads right to left."
   ]
 }
