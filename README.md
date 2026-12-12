@@ -14,7 +14,7 @@ Security covers virus checks through four sources, spyware checks, Wi-Fi securit
 
 It also has a room-by-room coverage survey, a history with charts, PDF, QR and CSV reports, and a settings backup.
 
-Six languages, dark mode and themes, and it updates itself.
+Thirteen languages: Arabic, English, Spanish, German, French, Chinese, Portuguese (Brazil), Russian, Italian, Turkish, Indonesian, Hindi and Persian. Plus dark mode and themes, and it updates itself.
 
 No account, no sign-up, and nothing is uploaded from your phone.
 
