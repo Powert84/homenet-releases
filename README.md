@@ -18,5 +18,5 @@ Thirteen languages: Arabic, English, Spanish, German, French, Chinese, Portugues
 
 No account, no sign-up, and nothing is uploaded from your phone.
 
-Last release: 1.0.128
+Last release: 1.0.129
 Releases: https://github.com/Powert84/homenet-releases/releases
