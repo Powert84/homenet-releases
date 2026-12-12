@@ -1,19 +1,19 @@
 {
-  "versionCode": 115,
-  "versionName": "1.0.114",
-  "apkUrl": "https://github.com/Powert84/homenet-releases/releases/download/v1.0.114/HomeNet-1.0.114.apk",
+  "versionCode": 116,
+  "versionName": "1.0.115",
+  "apkUrl": "https://github.com/Powert84/homenet-releases/releases/download/v1.0.115/HomeNet-1.0.115.apk",
   "apkUrls": [
-    "https://github.com/Powert84/homenet-releases/releases/download/v1.0.114/HomeNet-1.0.114.apk"
+    "https://github.com/Powert84/homenet-releases/releases/download/v1.0.115/HomeNet-1.0.115.apk"
   ],
-  "sha256": "60f8feefe547a0f637e34063e9af978d9522da1a4702b9ec80b12b13c2e90100",
+  "sha256": "d80208e7bfc09db9d740900b808ffa84bb0e9ca294fb90a4b6389b0a819db178",
   "changelogAr": [
-    "نافذة التحديث بقت تعرض «إيه الجديد» سطر سطر.",
-    "سطر «تحديث متاح» في القايمة بقى تحته أول تغيير.",
-    "لو المانيفست مفيهوش تغييرات، مفيش سطر فاضي."
+    "إصلاح رسالة الخطأ الإنجليزية اللي كانت بتظهر في نافذة التحديث.",
+    "فحص التحديث بقى بيفتح اتصال جديد لكل تحويل، فالفحص بيكمل من غير أخطاء.",
+    "«ثغرات الراوتر» بقى بيقول «مفتوح من بره» و«مقفول من بره» بدل «مفعّل/مغلق»."
   ],
   "changelogEn": [
-    "The update dialog now lists what is new, one line at a time.",
-    "The menu update row shows the first change under the version.",
-    "With no changelog in the manifest, nothing empty is shown."
+    "Fixed the English error message that sometimes appeared in the update window.",
+    "The update check now opens a new connection for every redirect, so it finishes without errors.",
+    "The router exposure row now says open from outside or closed from outside instead of on and off."
   ]
 }
