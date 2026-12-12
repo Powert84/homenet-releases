@@ -1,19 +1,21 @@
 {
-  "versionCode": 130,
-  "versionName": "1.0.129",
-  "apkUrl": "https://github.com/Powert84/homenet-releases/releases/download/v1.0.129/HomeNet-1.0.129.apk",
+  "versionCode": 131,
+  "versionName": "1.0.130",
+  "apkUrl": "https://github.com/Powert84/homenet-releases/releases/download/v1.0.130/HomeNet-1.0.130.apk",
   "apkUrls": [
-    "https://github.com/Powert84/homenet-releases/releases/download/v1.0.129/HomeNet-1.0.129.apk"
+    "https://github.com/Powert84/homenet-releases/releases/download/v1.0.130/HomeNet-1.0.130.apk"
   ],
-  "sha256": "a49a0f9248a03746b5be2628e48a69714f366466f4ebac79c5c41b4b5b1b61a4",
+  "sha256": "0b4bcca2587aade31eae64d8b09b3d083149782885b8bb45cf96f97ee218f919",
   "changelogAr": [
-    "أعمدة الإشارة بقت من نفس النسبة المكتوبة جنبها: كل عمود 20%، فـ40% = عمودين و100% = خمسة.",
-    "النسبة نفسها بقت من مقياس RSRP: ‎-80 dBm أو أقوى = 100%، و‎-140 dBm = 0%.",
+    "اسم الشبكة بقى يقول ليه مش ظاهر: «محتاج صلاحية الموقع» أو «محتاج الموقع مفعّل»، والضغط عليه بيفتح الإعداد اللي ناقص.",
+    "عنوان IP بقى بيتقرا من واجهة الواي فاي نفسها، فمش بياخد عنوان الـVPN.",
+    "سطرين جداد في الاتصال الحالي: نوع الاتصال (Wi-Fi أو بيانات الموبايل)، وحالة الـVPN.",
     "كشف الكاميرات بقى يستخدم ONVIF وUPnP وmDNS ومعاهم منافذ الكاميرات، ويقول كام جهاز اتفحص وكام منفذ فتح."
   ],
   "changelogEn": [
-    "The signal bars now come from the percent printed next to them: each bar is 20%, so 40% is two bars and 100% is five.",
-    "The percent itself now uses the RSRP scale: -80 dBm or better is 100%, -140 dBm is 0%.",
+    "The network name now says why it is hidden: the location permission or Location itself, and tapping it opens the setting that is missing.",
+    "The IP address now comes from the Wi-Fi interface itself, so a VPN address is not shown as the Wi-Fi one.",
+    "Two new rows in the current connection: the connection type (Wi-Fi or mobile data) and the VPN state.",
     "Camera discovery now uses ONVIF, UPnP, mDNS and the camera ports, and reports how many devices were probed and how many ports opened."
   ]
 }
