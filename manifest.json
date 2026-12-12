@@ -1,17 +1,19 @@
 {
-  "versionCode": 127,
-  "versionName": "1.0.126",
-  "apkUrl": "https://github.com/Powert84/homenet-releases/releases/download/v1.0.126/HomeNet-1.0.126.apk",
+  "versionCode": 128,
+  "versionName": "1.0.127",
+  "apkUrl": "https://github.com/Powert84/homenet-releases/releases/download/v1.0.127/HomeNet-1.0.127.apk",
   "apkUrls": [
-    "https://github.com/Powert84/homenet-releases/releases/download/v1.0.126/HomeNet-1.0.126.apk"
+    "https://github.com/Powert84/homenet-releases/releases/download/v1.0.127/HomeNet-1.0.127.apk"
   ],
-  "sha256": "e055ea44a7d919f991a577c1ee401d32bc8d3403ec0bf7bad520b494fcef9599",
+  "sha256": "a2665cd0e92ed044db593f81a70b55eb09d7590fabc6dd69bd7dfbf86b628b6c",
   "changelogAr": [
-    "صفحة الملخص: حالة الاتصال، عدد الأجهزة، آخر سرعة، آخر فحص أمان، وشبكة الموبايل — وكل سطر بيفتح قسمه.",
-    "npoint اتشال من التطبيق: المصادر GitHub API وraw بس."
+    "قسم الراوتر بقى بيقرا إعدادات الواي فاي من صفحة الراوتر نفسها: الاسم، القناة، عرض القناة، التشفير، وWPS.",
+    "القراءة بس — مفيش أي كتابة أو تغيير على الراوتر في النسخة دي.",
+    "اللي مايتقراش بيتكتب «غير متاح»."
   ],
   "changelogEn": [
-    "A summary card: connection, device count, last speed, last security check and the mobile network, each line opening its section.",
-    "npoint is gone from the app: the sources are the GitHub API and raw only."
+    "The router section now reads the Wi-Fi settings from the router own page: name, channel, channel width, encryption and WPS.",
+    "Read only: nothing is written to the router in this version.",
+    "Anything unreadable says Not available."
   ]
 }
