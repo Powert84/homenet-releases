@@ -10,6 +10,8 @@ It discovers the devices on your network with their names and vendors, tells you
 
 It tests the network: ping, traceroute, packet loss and jitter, download and upload speed, per-app data usage, DNS leaks, and line stability over 24 hours.
 
+Mobile network check: carrier, network type (5G/4G/3G/2G), a signal meter with dBm and percent, roaming, data state, IP and usage, per SIM, and "Not available" for anything Android does not expose.
+
 Security covers virus checks through four sources, spyware checks, Wi-Fi security, UPnP exposure, app permissions, fake access points, and whether your router is reachable from outside.
 
 It also has a room-by-room coverage survey, a history with charts, PDF, QR and CSV reports, and a settings backup.
