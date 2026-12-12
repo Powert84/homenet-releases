@@ -1,19 +1,19 @@
 {
-  "versionCode": 114,
-  "versionName": "1.0.113",
-  "apkUrl": "https://github.com/Powert84/homenet-releases/releases/download/v1.0.113/HomeNet-1.0.113.apk",
+  "versionCode": 115,
+  "versionName": "1.0.114",
+  "apkUrl": "https://github.com/Powert84/homenet-releases/releases/download/v1.0.114/HomeNet-1.0.114.apk",
   "apkUrls": [
-    "https://github.com/Powert84/homenet-releases/releases/download/v1.0.113/HomeNet-1.0.113.apk"
+    "https://github.com/Powert84/homenet-releases/releases/download/v1.0.114/HomeNet-1.0.114.apk"
   ],
-  "sha256": "af655025c8c6e46b14c0677cf64780b847eb4a69c422731424c7098e42a3ca30",
+  "sha256": "60f8feefe547a0f637e34063e9af978d9522da1a4702b9ec80b12b13c2e90100",
   "changelogAr": [
-    "مشاركة التقرير بـQR",
-    "الاكسس DAP-1360 اتصلّح",
-    "موديل الراوتر مايتخمّنش"
+    "نافذة التحديث بقت تعرض «إيه الجديد» سطر سطر.",
+    "سطر «تحديث متاح» في القايمة بقى تحته أول تغيير.",
+    "لو المانيفست مفيهوش تغييرات، مفيش سطر فاضي."
   ],
   "changelogEn": [
-    "Share the report by QR",
-    "DAP-1360 access point fixed",
-    "Router model is no longer guessed"
+    "The update dialog now lists what is new, one line at a time.",
+    "The menu update row shows the first change under the version.",
+    "With no changelog in the manifest, nothing empty is shown."
   ]
 }
