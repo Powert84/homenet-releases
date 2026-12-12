@@ -18,5 +18,5 @@ Six languages, dark mode and themes, and it updates itself.
 
 No account, no sign-up, and nothing is uploaded from your phone.
 
-Last release: 1.0.114
+Last release: 1.0.115
 Releases: https://github.com/Powert84/homenet-releases/releases
