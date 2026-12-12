@@ -1,11 +1,11 @@
 {
-  "versionCode": 131,
-  "versionName": "1.0.130",
-  "apkUrl": "https://github.com/Powert84/homenet-releases/releases/download/v1.0.130/HomeNet-1.0.130.apk",
+  "versionCode": 132,
+  "versionName": "1.0.131",
+  "apkUrl": "https://github.com/Powert84/homenet-releases/releases/download/v1.0.131/HomeNet-1.0.131.apk",
   "apkUrls": [
-    "https://github.com/Powert84/homenet-releases/releases/download/v1.0.130/HomeNet-1.0.130.apk"
+    "https://github.com/Powert84/homenet-releases/releases/download/v1.0.131/HomeNet-1.0.131.apk"
   ],
-  "sha256": "0b4bcca2587aade31eae64d8b09b3d083149782885b8bb45cf96f97ee218f919",
+  "sha256": "1daf7356a2f6e3fadcda6aff4b7f44f246c3b7edb530f06e83eb566663c42d25",
   "changelogAr": [
     "اسم الشبكة بقى يقول ليه مش ظاهر: «محتاج صلاحية الموقع» أو «محتاج الموقع مفعّل»، والضغط عليه بيفتح الإعداد اللي ناقص.",
     "عنوان IP بقى بيتقرا من واجهة الواي فاي نفسها، فمش بياخد عنوان الـVPN.",
