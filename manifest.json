@@ -1,23 +1,25 @@
 {
-  "versionCode": 136,
-  "versionName": "1.0.135",
-  "apkUrl": "https://github.com/Powert84/homenet-releases/releases/download/v1.0.135/HomeNet-1.0.135.apk",
+  "versionCode": 139,
+  "versionName": "1.0.138",
+  "apkUrl": "https://github.com/Powert84/homenet-releases/releases/download/v1.0.138/HomeNet-1.0.138.apk",
   "apkUrls": [
-    "https://github.com/Powert84/homenet-releases/releases/download/v1.0.135/HomeNet-1.0.135.apk"
+    "https://github.com/Powert84/homenet-releases/releases/download/v1.0.138/HomeNet-1.0.138.apk"
   ],
-  "sha256": "10928ec7da91bec19970efaeeb377af570de073cd82987268b3885ecb10df910",
+  "sha256": "f85c7a8285dbfb460d8ec08236e424d3e3ef14a80ae9354311a977c979388e25",
   "changelogAr": [
-    "واجهة جديدة: كارت الاتصال بالمقاسات الأربعة، أربع أزرار سريعة، أدوات الشبكة مرقّمة 1-16، الملخص، وشريط سفلي.",
-    "ثيم فاتح بألوان الصورة المرجعية: هيدر كحلي، كارت اتصال بتدرج أزرق، خلفية فاتحة وكروت بيضاء.",
-    "أسماء الشريط السفلي كاملة، والشريط بيحسب شريط النظام.",
-    "اسم الشبكة بقى يقول ليه مش ظاهر، وعنوان IP بقى بتاع الواي فاي مش الـVPN، وسطرين جداد: نوع الاتصال وحالة الـVPN.",
-    "كشف الكاميرات بـONVIF وUPnP وmDNS مع منافذ الكاميرات، وأعمدة الإشارة من نفس النسبة على مقياس RSRP."
+    "التحكم في الراوتر بقى بيغيّر كمان مش بيقرا بس: الاسم والقناة والعرض والتشفير وWPS، بتأكيد قبل أي تغيير وحفظ القيم القديمة والرجوع ليها لو التغيير ما ظهرش.",
+    "تحديث تلقائي: فحص عند فتح التطبيق وكل 12 ساعة، وإشعار لما يبقى فيه نسخة جديدة، وزرار التحديث اليدوي زي ما هو.",
+    "كشف الكاميرات بماركات أكتر: Hikvision وDahua وAxis وReolink وFoscam وUniview وAmcrest وAnnke وZosi وImou وEzviz وWyze وTP-Link، مع ONVIF وUPnP وmDNS.",
+    "القناة المقترحة بقت حساب واحد في كل الصفحات، وجنبه سبب الاقتراح.",
+    "وصف الإشارة اتظبط: -72 dBm بقت «مقبولة» مش «ضعيفة».",
+    "سطر «شكل الواجهة» في الإعدادات: الجديد أو القديم، والتبديل فوري."
   ],
   "changelogEn": [
-    "A new interface: connection card with four metrics, four quick actions, a numbered 1-16 tools grid, the summary card and a bottom bar.",
-    "A light theme matching the reference colours: navy header, blue gradient connection card, light background and white cards.",
-    "Bottom bar labels are complete and the bar accounts for the system bar.",
-    "The network name now says why it is hidden, the IP is the Wi-Fi one rather than a VPN one, and two new rows: connection type and VPN state.",
-    "Camera discovery over ONVIF, UPnP and mDNS with the camera ports, and signal bars taken from the same RSRP-based percent."
+    "Router control can now change settings, not only read them: name, channel, width, encryption and WPS, with confirmation before any change, the old values saved, and a rollback if the change does not show up.",
+    "Automatic updates: a check on app open and every 12 hours, a notification when a new build is ready, and the manual update button as before.",
+    "Camera discovery covers more brands: Hikvision, Dahua, Axis, Reolink, Foscam, Uniview, Amcrest, Annke, Zosi, Imou, Ezviz, Wyze and TP-Link, with ONVIF, UPnP and mDNS.",
+    "The suggested channel is now one calculation everywhere, with the reason shown beside it.",
+    "The signal wording is fixed: -72 dBm reads as acceptable rather than weak.",
+    "A UI style row in Settings: new or old, switching instantly."
   ]
 }
