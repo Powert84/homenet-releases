@@ -1,23 +1,22 @@
-# شبكة البيت
+# HomeNet
 
-شبكة البيت: تطبيق أندرويد بيوريك شبكتك كلها في مكان واحد.
+HomeNet shows your whole Wi-Fi network in one place.
 
-بيقرا تفاصيل اتصالك: الاسم، قوة الإشارة، القناة والتردد، عرض القناة، سرعة الوصلة، معرف الراوتر، عنوانك، وخوادم DNS، ومعاه سطر بيفتح لوحة الراوتر على طول.
+It reads your connection: network name, signal strength, channel and frequency, channel width, link speed, router identifier, your address and DNS servers, with a one-tap link that opens the router admin page.
 
-بيرصد الشبكات القريبة ويحلل الزحمة على كل قناة، ويرسم رسم القنوات ورسم الوقت، ويفلتر على 2.4 أو 5 أو 6 جيجا، ويطلع تفاصيل كل شبكة: BSSID، القناة الأساسية والمركزية، المدى، المسافة، المعيار (واي فاي 4 و5 و6 و6E و7)، والأمان بالتفصيل.
+It scans nearby networks, analyses how crowded each channel is, draws a channel graph and a time graph, filters by 2.4, 5 or 6 GHz, and shows full details for every network: BSSID, primary and center channel, width range, distance, standard (Wi-Fi 4, 5, 6, 6E and 7), and the security details.
 
-بيكشف الأجهزة على الشبكة بأسمائها ومصنّعينها، ويعرفك مين جديد دخل، ويفحص المنافذ المفتوحة على أي جهاز، ويكشف الكاميرات، ويوريك الأجهزة القديمة اللي مش بتتحدث.
+It discovers the devices on your network with their names and vendors, tells you when a new one joins, scans open ports on any device, detects cameras, and lists old devices that no longer get updates.
 
-بيختبر الشبكة: بينج، تتبع مسار، فقد حزم وjitter، سرعة تحميل ورفع، استهلاك كل تطبيق، تسريب DNS، واستقرار الخط على 24 ساعة.
+It tests the network: ping, traceroute, packet loss and jitter, download and upload speed, per-app data usage, DNS leaks, and line stability over 24 hours.
 
-وفي الأمان: فحص فيروسات بأربع مصادر، فحص تجسس، أمان الواي فاي، ثغرات UPnP، صلاحيات البرامج، كشف الشبكات المزيفة، وهل راوترك مفتوح من بره.
+Security covers virus checks through four sources, spyware checks, Wi-Fi security, UPnP exposure, app permissions, fake access points, and whether your router is reachable from outside.
 
-وفيه تحليل تغطية بالغرف، سجل تاريخي بالرسوم، تقرير PDF وQR وCSV، ونسخة احتياطية للإعدادات.
+It also has a room-by-room coverage survey, a history with charts, PDF, QR and CSV reports, and a settings backup.
 
-ست لغات، وضع ليلي وثيمات، وبيتحدث من نفسه.
+Six languages, dark mode and themes, and it updates itself.
 
-مفيش حساب، مفيش تسجيل، ومفيش رفع لأي ملف من تليفونك.
+No account, no sign-up, and nothing is uploaded from your phone.
 
-آخر نسخة: 1.0.114
-
-[صفحة الإصدارات](https://github.com/Powert84/homenet-releases/releases)
+Last release: 1.0.114
+Releases: https://github.com/Powert84/homenet-releases/releases
