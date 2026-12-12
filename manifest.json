@@ -1,19 +1,17 @@
 {
-  "versionCode": 125,
-  "versionName": "1.0.124",
-  "apkUrl": "https://github.com/Powert84/homenet-releases/releases/download/v1.0.124/HomeNet-1.0.124.apk",
+  "versionCode": 127,
+  "versionName": "1.0.126",
+  "apkUrl": "https://github.com/Powert84/homenet-releases/releases/download/v1.0.126/HomeNet-1.0.126.apk",
   "apkUrls": [
-    "https://github.com/Powert84/homenet-releases/releases/download/v1.0.124/HomeNet-1.0.124.apk"
+    "https://github.com/Powert84/homenet-releases/releases/download/v1.0.126/HomeNet-1.0.126.apk"
   ],
-  "sha256": "c49b9740a7b5abcccb56d4fa63e7b9bf92624e0c48f552ef953833e5157a40f0",
+  "sha256": "e055ea44a7d919f991a577c1ee401d32bc8d3403ec0bf7bad520b494fcef9599",
   "changelogAr": [
-    "تطبيقات النظام وتطبيقات الشركة المصنّعة (com.samsung. وcom.sec. وغيرها) خرجت من قسم «التطبيقات التي تملك وصولًا» ومن المشبوهين، وبقت في قسم لوحدها اسمه «تطبيقات النظام».",
-    "قسم الوصول بقى يعرض اللي المستخدم مسطّبه بس، وجنبه العدد الكلي.",
-    "كل سطر بيقول نوع الوصول: خدمة وصول، مدير الجهاز، الظهور فوق التطبيقات، الإشعارات، الاستخدام، الرسائل والمكالمات، تثبيت تطبيقات."
+    "صفحة الملخص: حالة الاتصال، عدد الأجهزة، آخر سرعة، آخر فحص أمان، وشبكة الموبايل — وكل سطر بيفتح قسمه.",
+    "npoint اتشال من التطبيق: المصادر GitHub API وraw بس."
   ],
   "changelogEn": [
-    "System apps and maker apps (com.samsung., com.sec. and the rest) left the access and suspicious lists and now sit in their own System apps section.",
-    "The access section now shows only what the user installed, with the total count beside the name.",
-    "Every row names its kind of access: accessibility service, device admin, display over apps, notifications, usage, messages and calls, installing apps."
+    "A summary card: connection, device count, last speed, last security check and the mobile network, each line opening its section.",
+    "npoint is gone from the app: the sources are the GitHub API and raw only."
   ]
 }
